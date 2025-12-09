@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Flame, BicepsFlexed, Scale } from 'lucide-react';
+import { Flame, Dumbbell, Scale } from 'lucide-react';
 import { cn } from '../utils';
 
 const WorkoutSuggestions = () => {
@@ -19,7 +19,7 @@ const WorkoutSuggestions = () => {
         },
         {
             title: "Muscle Gain",
-            icon: BicepsFlexed, // Using generic fallback if not available, but lucide has it
+            icon: Dumbbell,
             color: "text-blue-500",
             bg: "bg-blue-500/10",
             border: "border-blue-500/20",
